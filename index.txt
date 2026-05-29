@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InAmigos Foundation</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <nav>
+
+        <div class="logo">
+
+            <img src="images/logo/logo.jpg" alt="InAmigos Foundation Logo">
+
+        </div>
+
+        <ul>
+
+            <li><a href="#about">About</a></li>
+
+            <li><a href="#projects">Projects</a></li>
+
+            <li><a href="#impact">Impact</a></li>
+
+            <li><a href="#gallery">Gallery</a></li>
+
+            <li><a href="#contact">Join Us</a></li>
+
+        </ul>
+
+    </nav>
+
+
+
+
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1>Uniting Minds For Change</h1>
+
+            <p>
+                Empowering communities through education,
+                sustainability, social awareness,
+                and impactful volunteer initiatives.
+            </p>
+
+            <a href="#contact" class="btn">
+                Become a Volunteer
+            </a>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about-section" id="about">
+
+        <div class="section-title">
+
+            <h2>About Us</h2>
+
+        </div>
+
+        <div class="about-content">
+
+            <p>
+                InAmigos Foundation is a youth-driven non-profit organization
+                dedicated to creating meaningful social impact through
+                education, community development, environmental awareness,
+                and empowerment initiatives.
+            </p>
+
+            <p>
+                Founded with the vision of “Uniting Minds for Change,”
+                the organization actively works towards building
+                a more inclusive, aware, and sustainable society
+                through volunteer engagement and impactful campaigns.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= PROJECTS SECTION ================= -->
+
+    <section class="projects-section" id="projects">
+
+        <div class="section-title">
+
+            <h2>Our Projects</h2>
+
+        </div>
+
+        <div class="projects-container">
+
+
+
+            <!-- PROJECT 1 -->
+
+            <div class="project-card">
+
+                <img src="images/projects/seva.jpg" alt="Project SEVA">
+
+                <div class="project-content">
+
+                    <h3>Project SEVA</h3>
+
+                    <p>
+                        Supporting communities through social welfare initiatives,
+                        volunteer drives, and awareness campaigns.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-- PROJECT 2 -->
+
+            <div class="project-card">
+
+                <img src="images/projects/bachpanshala.jpg" alt="Project BACHPANSHALA">
+
+                <div class="project-content">
+
+                    <h3>Project BACHPANSHALA</h3>
+
+                    <p>
+                        Focused on educational support and learning opportunities
+                        for underprivileged children.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- PROJECT 3 -->
+
+            <div class="project-card">
+
+                <img src="images/projects/udaan.jpg" alt="Project UDAAN">
+
+                <div class="project-content">
+
+                    <h3>Project UDAAN</h3>
+
+                    <p>
+                        Empowering youth with skills, confidence,
+                        and opportunities for future growth.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- PROJECT 4 -->
+
+            <div class="project-card">
+
+                <img src="images/projects/jeev.jpg" alt="Project JEEV">
+
+                <div class="project-content">
+
+                    <h3>Project JEEV</h3>
+
+                    <p>
+                        Creating awareness about wellbeing,
+                        healthcare, and community support initiatives.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+
+
+            <!-- PROJECT 5 -->
+
+            <div class="project-card">
+
+                <img src="images/projects/prakriti.jpg" alt="Project PRAKRITI">
+
+                <div class="project-content">
+
+                    <h3>Project PRAKRITI</h3>
+
+                    <p>
+                        Encouraging sustainability and environmental awareness
+                        through green initiatives and campaigns.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= IMPACT SECTION ================= -->
+
+    <section class="impact-section" id="impact">
+
+        <div class="section-title">
+
+            <h2>Our Impact</h2>
+
+        </div>
+
+        <div class="impact-container">
+
+            <div class="impact-box">
+
+                <h3>50K+</h3>
+
+                <p>Lives Impacted</p>
+
+            </div>
+
+            <div class="impact-box">
+
+                <h3>30K+</h3>
+
+                <p>Youth Empowered</p>
+
+            </div>
+
+            <div class="impact-box">
+
+                <h3>1000+</h3>
+
+                <p>Volunteers</p>
+
+            </div>
+
+            <div class="impact-box">
+
+                <h3>100+</h3>
+
+                <p>Community Drives</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= GALLERY SECTION ================= -->
+
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-title">
+
+            <h2>Gallery</h2>
+
+        </div>
+
+        <div class="gallery-container">
+
+            <img src="images/gallery/gallery1.jpg" alt="">
+            <img src="images/gallery/gallery2.jpg" alt="">
+            <img src="images/gallery/gallery3.jpg" alt="">
+            <img src="images/gallery/gallery4.jpg" alt="">
+            <img src="images/gallery/gallery5.jpg" alt="">
+            <img src="images/gallery/gallery6.jpg" alt="">
+
+        </div>
+
+    </section>
+
+
+
+
+
+    <!-- ================= CTA SECTION ================= -->
+
+    <section class="cta-section" id="contact">
+
+        <h2>Be The Change You Want To See</h2>
+
+        <p>
+            Join InAmigos Foundation and contribute towards
+            meaningful social impact through volunteering
+            and awareness initiatives.
+        </p>
+
+        <a href="#" class="btn">
+
+            Join Us Today
+
+        </a>
+
+    </section>
+
+
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h3>InAmigos Foundation</h3>
+
+        <p>
+            Creating awareness, empowering communities,
+            and building a better future.
+        </p>
+
+    </footer>
+
+</body>
+
+</html>
+
